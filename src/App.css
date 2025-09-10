@@ -1,0 +1,258 @@
+/* Body */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to left, #743b3d, #a28687);
+  color: #141313;
+  transition: background 0.5s ease;
+}
+
+/* Navbar */
+.navbar {
+  background: #583032;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(12, 7, 7, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: background 0.3s ease;
+}
+
+.navbar:hover {
+  background: #4e1303;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: rgb(199, 152, 152);
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+/* Container */
+.container {
+  text-align: center;
+  padding: 2rem 1rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Search */
+.search-box {
+  margin: 1.5rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+input {
+  padding: 0.7rem 1rem;
+  width: 250px;
+  border: 1px solid #4f3535;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #150b08;
+  box-shadow: 0 0 5px rgba(255,112,67,0.5);
+}
+
+.btn {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  background: #472c32;
+  color: rgb(249, 241, 241);
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #873c49;
+  transform: scale(1.05);
+}
+
+.btn.random {
+  background: #512b2b;
+}
+
+.btn.random:hover {
+  background: #713b3b;
+}
+
+/* Cards */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 2rem;
+  gap: 20px;
+}
+
+.card {
+  background: rgb(221, 209, 209);
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  width: 250px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(148, 89, 89, 0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card img:hover {
+  transform: scale(1.1);
+}
+
+.card-content {
+  padding: 1rem;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+  transition: color 0.3s;
+}
+
+.card h3:hover {
+  color: #8f6767;
+}
+
+/* Recipe Details */
+.details {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  animation: fadeIn 0.5s ease;
+}
+
+.details img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.details img:hover {
+  transform: scale(1.02);
+}
+
+.details h3 {
+  margin-top: 1.5rem;
+  color: #cfc8c5;
+}
+
+.details ul {
+  list-style: disc inside;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.details li {
+  padding: 3px 0;
+}
+
+/* Loading & Empty */
+.loading, .empty {
+  font-size: 1.2rem;
+  margin-top: 2rem;
+  color: #666;
+  animation: fadeIn 0.5s ease;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  input {
+    width: 80%;
+  }
+
+  .details {
+    margin: 1rem;
+    padding: 1rem;
+  }
+  .fade {
+  animation: fadeIn 0.5s ease;
+}
+.nav-link {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.logo:hover {
+  color: #ffccbc;
+  transform: scale(1.05);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* center navbar items */
+  gap: 100px; /* spacing between logo and links */
+}
+h2 {
+  margin-top: 2rem;
+  color: #040403;
+  text-align: left;
+  padding-left: 10px;
+}
+
+@media screen and (max-width: 768px) {
+  h2 {
+    text-align: left;
+    padding-left: 10;
+  }
+}
+.btn.save {
+  margin-top: 5px;
+  background: #ff4081;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn.save.active {
+  background: #e91e63;
+}
+
+.btn.save:hover {
+  transform: scale(10);
+}
+
+
+}
